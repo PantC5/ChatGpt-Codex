@@ -6,4 +6,4 @@
 
 ## Spil
 
-- [Nytårsbrag](nytaarsspil/index.html) – mobilspil i én HTML-fil (prototype). Åbn filen i en browser. Sværhedsgraden rettes i `LEVELS` øverst i koden.
+- [Nytårsbrag](nytaarsspil/index.html) – mobilspil i én HTML-fil (prototype). Åbn filen i en browser. Sværhedsgraden rettes i `RULES` øverst i koden.
